@@ -65,7 +65,7 @@ jobs:
           helm plugin install https://github.com/halkeye/helm-repo-html
           helm repo-html
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v1
+        uses: actions/upload-pages-artifact@v5
         with:
           # Upload entire repository
           path: '.'
